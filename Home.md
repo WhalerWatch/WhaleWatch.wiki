@@ -7,3 +7,7 @@ Instructions for install on EC2 instance (a bit dated, hacky): https://gist.gith
 AMI with TensorFlow: https://aws.amazon.com/marketplace/pp/B01AOE205O
 
 Set up Jupyter notebook server: http://jupyter-notebook.readthedocs.org/en/latest/public_server.html
+
+Matplotlib:
+- `sudo yum install freetype-devel libpng-devel`
+- `sudo pip install matplotlib`
