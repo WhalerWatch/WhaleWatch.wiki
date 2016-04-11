@@ -3,8 +3,8 @@
 2  AMI with TensorFlow: https://aws.amazon.com/marketplace/pp/B01AOE205O
 
 3  Update packages:
-- 'sudo yum update'
-- 'sudo yum upgrade'
+- `sudo yum update`
+- `sudo yum upgrade`
 
 4  Set up a secure Jupyter notebook server: http://jupyter-notebook.readthedocs.org/en/latest/public_server.html
 
